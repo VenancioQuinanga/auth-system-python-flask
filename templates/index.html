@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="{{ url_for('static', filename='css/main.css') }}" rel="stylesheet">
+    <title>Flask Básico</title>
+</head>
+<body>
+    <h1 class="text-3xl font-bold text-blue-600">Olá Flask + Tailwind!</h1>
+    <div class="mt-5 bg-gray-100 border-gray-100 border-radius-10 w-50 ms-auto me-auto">
+        <h2>Digite seu nome:</h2>
+        <form action="/congratulations" method="post">
+            <input type="text" name="nome" required>
+            <input type="submit" value="Enviar">
+        </form>
+    </div>
+</body>
+</html>

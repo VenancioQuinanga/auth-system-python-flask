@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="{{ url_for('static', filename='css/main.css') }}" rel="stylesheet">
+    <title>Flask Básico</title>
+</head>
+<body>
+    {% if nome %}
+    <h1>Olá, {{nome}}! Seja bem-vindo ao Flask!</h1>
+    {% else %}
+    <h1>Olá! Seja bem-vindo ao Flask! Você não disse seu nome</h1>
+    {% endif %}
+</body>
+</html>

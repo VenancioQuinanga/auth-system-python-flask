@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Flask Básico</title>
+    <link href="{{ url_for('static', filename='css/main.css') }}" rel="stylesheet">
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="bg-white shadow-lg rounded-lg p-8 w-full max-w-md">
+        <h1 class="text-3xl font-bold text-blue-600 mb-6 text-center">Login</h1>
+        <form action="/login" method="post" class="space-y-4">
+            <div>
+                <label for="nome" class="block text-sm font-medium text-gray-700">Digite seu nome:</label>
+                <input type="text" name="nome" id="nome" required
+                       class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <div>
+                <input type="submit" value="Enviar"
+                       class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 transition">
+            </div>
+        </form>
+        {% if nome %}
+            <p class="mt-4 text-green-600 text-center">Olá, {{ nome }}!</p>
+        {% endif %}
+    </div>
+</body>
+</html>

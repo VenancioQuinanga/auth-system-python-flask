@@ -1,0 +1,14 @@
+python -m venv venv
+venv\Scripts\activate  # Windows
+source venv/bin/activate  # Linux/macOS
+
+pip install flask
+
+flask --app app.py run
+
+npm init -y
+npm install -D tailwindcss
+npx tailwindcss init
+
+npm install -D tailwindcss @tailwindcss/cli
+npx tailwindcss-cli -i ./static/src/input.css -o ./static/css/main.css --watch
